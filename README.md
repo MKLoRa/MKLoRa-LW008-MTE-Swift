@@ -45,10 +45,20 @@ Swift Package Manager
 .package(url: "https://github.com/MKLoRa/MKLoRa-LW008-MTE-Swift.git", branch: "main")
 ```
 
+The package provides two products:
+
+| Product | Contents |
+| --- | --- |
+| `MKLoRaWANMTESwiftSDK` | SDK layer only: scanning, connection, data reading and device configuration |
+| `MKLoRaWANMTESwift` | SDK layer plus the built-in UI layer |
+
+Depend on `MKLoRaWANMTESwiftSDK` if you only need the SDK layer.
+
 Then import the module:
 
 ```swift
-import MKLoRaWANMTESwift
+import MKLoRaWANMTESwiftSDK   // SDK layer only
+// import MKLoRaWANMTESwift // SDK layer + built-in UI layer
 ```
 
 Add the bluetooth usage description to your `Info.plist`:
